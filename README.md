@@ -14,6 +14,7 @@ starts. It serves Northern Arc's direct onboarding (DO) and convenience finance
 | Document | What it covers |
 |---|---|
 | [docs/prd.md](docs/prd.md) | Product requirements: problem, goals, users, scope by release, functional and non-functional requirements, data model, architecture, AI guardrails, release plan, risks |
+| [docs/implementation-plan.md](docs/implementation-plan.md) | MVP build plan: run walkthrough, code layout, build order, what Northern Arc must provide |
 | [docs/adr/](docs/adr/) | Architecture decision records |
 | [docs/images/architecture.png](docs/images/architecture.png) | Architecture picture (agent service, lending context, approved spec) |
 
